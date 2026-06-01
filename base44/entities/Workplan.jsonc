@@ -1,0 +1,111 @@
+{
+  "name": "Workplan",
+  "type": "object",
+  "properties": {
+    "wo_number": {
+      "type": "string",
+      "description": "Work Order number e.g. WO-2024-0042"
+    },
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Pending Approval",
+        "Approved",
+        "In Progress",
+        "Complete",
+        "Rejected"
+      ],
+      "default": "Draft"
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "Minor",
+        "Standard",
+        "Complex",
+        "Major"
+      ],
+      "default": "Standard"
+    },
+    "eval_rating": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "Evaluator rating"
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "Array of work line items"
+    },
+    "est_labor_hours": {
+      "type": "number"
+    },
+    "est_parts_cost": {
+      "type": "number"
+    },
+    "est_total_cost": {
+      "type": "number"
+    },
+    "approved_cost": {
+      "type": "number"
+    },
+    "actual_cost": {
+      "type": "number"
+    },
+    "target_list_price": {
+      "type": "number",
+      "description": "Expected sale price from UnitCard"
+    },
+    "margin_pct": {
+      "type": "number",
+      "description": "Calculated margin percentage"
+    },
+    "approval_decision": {
+      "type": "string",
+      "enum": [
+        "Approved",
+        "Rejected",
+        "Approved with Changes"
+      ]
+    },
+    "approval_notes": {
+      "type": "string"
+    },
+    "approved_by": {
+      "type": "string"
+    },
+    "approved_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "line_decisions": {
+      "type": "object",
+      "description": "Per-line approval decisions keyed by line index"
+    },
+    "submitted_by": {
+      "type": "string"
+    },
+    "submitted_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}

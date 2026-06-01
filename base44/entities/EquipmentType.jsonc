@@ -1,0 +1,43 @@
+{
+  "name": "EquipmentType",
+  "properties": {
+    "covers_types": {
+      "description": "List of specific Supabase equipment_type values this template consolidates (e.g. 'EXCAVATOR', 'MINI EXCAVATOR'). Used when type dropdown writes a specific value but inspection template lookup needs to match by membership.",
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "display_order": {
+      "description": "Sort order within family",
+      "type": "number"
+    },
+    "equipment_family": {
+      "description": "Equipment Family from the 25-family canonical taxonomy in Supabase make_model_lookup. Single source of truth.",
+      "type": "string"
+    },
+    "has_custom_template": {
+      "default": false,
+      "description": "Whether this type has a custom technical profile template",
+      "type": "boolean"
+    },
+    "name": {
+      "description": "Equipment type / unit template name. UPPERCASE convention.",
+      "type": "string"
+    },
+    "unit_kind": {
+      "default": "Equipment",
+      "description": "Distinguishes equipment unit templates from parts-lot templates and miscellaneous",
+      "enum": [
+        "Equipment",
+        "Parts",
+        "Other"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "type": "object"
+}

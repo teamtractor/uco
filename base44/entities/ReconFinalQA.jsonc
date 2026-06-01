@@ -1,0 +1,41 @@
+{
+  "name": "ReconFinalQA",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "recon_plan_id": {
+      "type": "string"
+    },
+    "qa_by": {
+      "type": "string"
+    },
+    "qa_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "Pass",
+        "Fail",
+        "Conditional Pass"
+      ],
+      "default": "Pass"
+    },
+    "checklist": {
+      "type": "object",
+      "description": "Key-value checklist items"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "follow_up_items": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}

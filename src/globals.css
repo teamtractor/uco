@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Color Palette */
+:root {
+  --navy: #0D2137;
+  --navy-dark: #1B3A5C;
+  --red-brand: #C0392B;
+  --light-blue: #EFF6FF;
+  --border: #E2E8F0;
+  --label: #64748B;
+  --body: #334155;
+  --heading: #1E293B;
+  --bg: #F8FAFC;
+  --white: #FFFFFF;
+  --success: #16A34A;
+  --warning: #EA580C;
+  --error: #EF4444;
+}
+
+/* Typography */
+.text-page-title {
+  @apply text-2xl font-semibold text-[#1E293B];
+}
+
+.text-section-header {
+  @apply text-xs uppercase font-bold tracking-wider text-[#0D2137];
+}
+
+.text-label {
+  @apply text-xs uppercase text-[#64748B];
+}
+
+.text-body {
+  @apply text-sm text-[#334155];
+}
+
+/* Buttons */
+.btn {
+  @apply inline-flex items-center justify-center gap-2 font-medium rounded transition-all duration-200;
+}
+
+.btn-primary {
+  @apply btn px-4 py-2 bg-[#0D2137] text-white rounded-md hover:bg-[#1B3A5C] shadow-sm hover:shadow-md active:shadow-sm;
+}
+
+.btn-primary-lg {
+  @apply btn-primary px-6 py-2.5 text-sm font-semibold;
+}
+
+.btn-secondary {
+  @apply btn px-4 py-2 bg-white text-[#1E293B] border border-[#CBD5E1] rounded-md hover:bg-[#F8FAFC] hover:border-[#94A3B8];
+}
+
+.btn-secondary-lg {
+  @apply btn-secondary px-6 py-2.5 text-sm font-semibold;
+}
+
+.btn-danger {
+  @apply btn px-4 py-2 bg-white text-[#EF4444] border border-[#EF4444] rounded-md hover:bg-[#FEF2F2] hover:border-[#DC2626];
+}
+
+.btn-danger-lg {
+  @apply btn-danger px-6 py-2.5 text-sm font-semibold;
+}
+
+/* Form inputs */
+.input-field {
+  @apply w-full px-3 py-2 bg-white border border-[#E2E8F0] rounded-sm text-sm text-[#1E293B] placeholder-[#94A3B8] focus:outline-none focus:border-[#0D2137] focus:ring-1 focus:ring-[#0D2137] transition-colors;
+}
+
+.input-label {
+  @apply block text-xs uppercase font-semibold text-[#64748B] mb-1.5;
+}

@@ -1,0 +1,52 @@
+{
+  "name": "ScanLog",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard id"
+    },
+    "scanned_by": {
+      "type": "string",
+      "description": "Email of user who scanned"
+    },
+    "scanned_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "scan_type": {
+      "type": "string",
+      "enum": [
+        "Quick View",
+        "Edit",
+        "Photo Capture",
+        "Receiving",
+        "Inspection",
+        "Lot Walk",
+        "Customer Demo",
+        "Inventory Audit",
+        "Other"
+      ]
+    },
+    "scan_source": {
+      "type": "string",
+      "description": "Mobile Camera / Manual Entry / NFC / Dashboard Link"
+    },
+    "device_info": {
+      "type": "string",
+      "description": "Browser user agent string"
+    },
+    "gps_lat": {
+      "type": "number"
+    },
+    "gps_lng": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "ReconPlan",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Submitted",
+        "Approved",
+        "Rejected",
+        "In Progress",
+        "Complete"
+      ],
+      "default": "Draft"
+    },
+    "total_est_cost": {
+      "type": "number"
+    },
+    "approved_budget": {
+      "type": "number"
+    },
+    "actual_cost": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "submitted_by": {
+      "type": "string"
+    },
+    "submitted_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "approved_by": {
+      "type": "string"
+    },
+    "approved_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rejected_reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}

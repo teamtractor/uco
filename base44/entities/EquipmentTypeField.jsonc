@@ -1,0 +1,73 @@
+{
+  "name": "EquipmentTypeField",
+  "type": "object",
+  "properties": {
+    "equipment_type_id": {
+      "type": "string",
+      "description": "Reference to EquipmentType entity id"
+    },
+    "field_key": {
+      "type": "string",
+      "description": "Unique snake_case key for this field (stored in spec_data)"
+    },
+    "field_label": {
+      "type": "string",
+      "description": "Human-readable field label"
+    },
+    "field_type": {
+      "type": "string",
+      "enum": [
+        "text",
+        "number",
+        "select",
+        "boolean",
+        "date",
+        "textarea"
+      ],
+      "default": "text",
+      "description": "Input type for this field"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Dropdown options for 'select' type fields"
+    },
+    "display_order": {
+      "type": "number",
+      "default": 0,
+      "description": "Sort order within the template"
+    },
+    "visible_on_detail": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show on unit detail page"
+    },
+    "visible_on_list": {
+      "type": "boolean",
+      "default": false,
+      "description": "Show as column in inventory list"
+    },
+    "visible_on_search": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include in search index"
+    },
+    "visible_on_reports": {
+      "type": "boolean",
+      "default": false,
+      "description": "Include in reports/exports"
+    },
+    "is_required": {
+      "type": "boolean",
+      "default": false,
+      "description": "Mark field as required"
+    }
+  },
+  "required": [
+    "equipment_type_id",
+    "field_key",
+    "field_label"
+  ]
+}

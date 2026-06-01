@@ -1,0 +1,82 @@
+{
+  "name": "LotWalkSession",
+  "type": "object",
+  "properties": {
+    "walker": {
+      "type": "string",
+      "description": "Email of the user conducting the lot walk"
+    },
+    "walker_name": {
+      "type": "string",
+      "description": "Display name of the walker"
+    },
+    "start_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "end_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "area_zone": {
+      "type": "string",
+      "description": "Area or zone being walked"
+    },
+    "total_scanned": {
+      "type": "number",
+      "default": 0
+    },
+    "total_matched": {
+      "type": "number",
+      "default": 0
+    },
+    "total_flagged": {
+      "type": "number",
+      "default": 0
+    },
+    "total_location_updated": {
+      "type": "number",
+      "default": 0
+    },
+    "total_unknown": {
+      "type": "number",
+      "default": 0
+    },
+    "total_missing": {
+      "type": "number",
+      "default": 0
+    },
+    "session_notes": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "In Progress",
+        "Completed",
+        "Cancelled"
+      ],
+      "default": "In Progress"
+    },
+    "scanned_unit_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of unit IDs scanned in this session"
+    },
+    "flagged_unit_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_unit_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,39 @@
+{
+  "name": "UnitPhoto",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard id"
+    },
+    "slot_name": {
+      "type": "string",
+      "description": "Slot identifier key"
+    },
+    "slot_label": {
+      "type": "string",
+      "description": "Human readable label"
+    },
+    "slot_category": {
+      "type": "string",
+      "description": "Category group (e.g. Exterior 4-Corners)"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "URL to the uploaded photo"
+    },
+    "captured_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the photo was taken/uploaded"
+    },
+    "captured_by": {
+      "type": "string",
+      "description": "Email of user who uploaded"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "slot_name"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "ReconVendorWork",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "vendor_name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "est_cost": {
+      "type": "number"
+    },
+    "actual_cost": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Sent to Vendor",
+        "In Progress",
+        "Returned",
+        "Invoiced",
+        "Complete"
+      ],
+      "default": "Pending"
+    },
+    "sent_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "returned_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "invoice_number": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "vendor_name"
+  ]
+}

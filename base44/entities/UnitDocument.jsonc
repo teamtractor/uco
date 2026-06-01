@@ -1,0 +1,39 @@
+{
+  "name": "UnitDocument",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "document_name": {
+      "type": "string"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "Title / MSO",
+        "Bill of Sale",
+        "Inspection Report",
+        "Workplan / WO",
+        "Photo Package",
+        "Warranty Docs",
+        "Transport / BOL",
+        "Vendor Invoice",
+        "Other"
+      ]
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "uploaded_by": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "document_name"
+  ]
+}

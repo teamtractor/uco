@@ -1,0 +1,59 @@
+{
+  "name": "VendorWork",
+  "type": "object",
+  "properties": {
+    "recon_plan_id": {
+      "type": "string"
+    },
+    "recon_job_id": {
+      "type": "string"
+    },
+    "unit_card_id": {
+      "type": "string"
+    },
+    "vendor_name": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "quote_amount": {
+      "type": "number"
+    },
+    "approved_amount": {
+      "type": "number"
+    },
+    "actual_invoice_amount": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Sent to Vendor",
+        "In Progress",
+        "Returned",
+        "Invoiced",
+        "Complete",
+        "Cancelled"
+      ],
+      "default": "Pending"
+    },
+    "expected_return_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "completed_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "vendor_name",
+    "scope"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "FinalReconQA",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "recon_plan_id": {
+      "type": "string"
+    },
+    "work_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "safety_pass": {
+      "type": "boolean",
+      "default": false
+    },
+    "operational_pass": {
+      "type": "boolean",
+      "default": false
+    },
+    "detail_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "disclosures_documented": {
+      "type": "boolean",
+      "default": false
+    },
+    "documents_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "release_decision": {
+      "type": "string",
+      "enum": [
+        "Release",
+        "Hold",
+        "Conditional Release"
+      ],
+      "default": "Hold"
+    },
+    "unresolved_issues_summary": {
+      "type": "string"
+    },
+    "completed_repairs_summary": {
+      "type": "string"
+    },
+    "qa_notes": {
+      "type": "string"
+    },
+    "released_by": {
+      "type": "string"
+    },
+    "released_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}

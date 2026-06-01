@@ -1,0 +1,38 @@
+{
+  "name": "CheckInNotification",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "stock_number": {
+      "type": "string"
+    },
+    "unit_label": {
+      "type": "string",
+      "description": "Year Make Model"
+    },
+    "technician": {
+      "type": "string"
+    },
+    "has_critical": {
+      "type": "boolean",
+      "default": false
+    },
+    "findings_count": {
+      "type": "number",
+      "default": 0
+    },
+    "read": {
+      "type": "boolean",
+      "default": false
+    },
+    "notified_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}

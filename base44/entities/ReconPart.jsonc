@@ -1,0 +1,54 @@
+{
+  "name": "ReconPart",
+  "type": "object",
+  "properties": {
+    "recon_job_id": {
+      "type": "string"
+    },
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard"
+    },
+    "part_name": {
+      "type": "string"
+    },
+    "part_number": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 1
+    },
+    "unit_cost": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Needed",
+        "Ordered",
+        "Received",
+        "Installed",
+        "Cancelled"
+      ],
+      "default": "Needed"
+    },
+    "supplier": {
+      "type": "string"
+    },
+    "order_number": {
+      "type": "string"
+    },
+    "eta_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "part_name"
+  ]
+}

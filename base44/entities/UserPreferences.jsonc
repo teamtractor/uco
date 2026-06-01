@@ -1,0 +1,81 @@
+{
+  "name": "UserPreferences",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user (unique identifier)"
+    },
+    "default_landing_page": {
+      "type": "string",
+      "enum": [
+        "Home",
+        "Dashboard",
+        "ReceivingStation"
+      ],
+      "default": "Home",
+      "description": "Default page when opening the app"
+    },
+    "dashboard_default_sort": {
+      "type": "string",
+      "enum": [
+        "stock_number",
+        "days_in_stock",
+        "current_status",
+        "equipment_class"
+      ],
+      "default": "stock_number",
+      "description": "Default sort field on Dashboard"
+    },
+    "dashboard_default_filter": {
+      "type": "string",
+      "default": "All",
+      "description": "Default status or class filter"
+    },
+    "items_per_page": {
+      "type": "number",
+      "enum": [
+        25,
+        50,
+        100,
+        9999
+      ],
+      "default": 50,
+      "description": "Rows per page on Dashboard"
+    },
+    "show_stale_alerts": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show stale unit alerts"
+    },
+    "show_receiving_alerts": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show receiving backlog alerts"
+    },
+    "show_lotwalk_alerts": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show lot walk overdue alerts"
+    },
+    "stale_threshold_days": {
+      "type": "number",
+      "default": 30,
+      "description": "Days until unit is considered stale"
+    },
+    "default_scan_action": {
+      "type": "string",
+      "enum": [
+        "Quick View",
+        "Edit",
+        "Photos",
+        "Inspect"
+      ],
+      "default": "Quick View",
+      "description": "Default action when scanning a QR code"
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}

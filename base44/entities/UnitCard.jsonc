@@ -1,0 +1,303 @@
+{
+  "name": "UnitCard",
+  "type": "object",
+  "required": [],
+  "properties": {
+    "internal_unit_id": {
+      "type": "string"
+    },
+    "stock_number": {
+      "type": "string"
+    },
+    "serial_pin_vin": {
+      "type": "string",
+      "description": "Primary serial / PIN / VIN \u2014 mapped to Airtable Serial / PIN / VIN"
+    },
+    "sub_status": {
+      "type": "string",
+      "description": "Mapped from Airtable Sub-Status"
+    },
+    "current_hours": {
+      "type": "number",
+      "description": "Mapped from Airtable Current Hours"
+    },
+    "airtable_record_id": {
+      "type": "string",
+      "description": "Airtable TR_Units record ID (recXXXXXXXXXXXXXX)"
+    },
+    "last_synced_to_airtable_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last time this record was pushed to Airtable"
+    },
+    "last_synced_from_airtable_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last time this record was pulled from Airtable"
+    },
+    "airtable_sync_status": {
+      "type": "string",
+      "enum": [
+        "Not Synced",
+        "Synced",
+        "Pending Sync",
+        "Sync Error",
+        "Conflict"
+      ],
+      "default": "Not Synced",
+      "description": "Current Airtable sync state"
+    },
+    "airtable_sync_error": {
+      "type": "string",
+      "description": "Last sync error message, if any"
+    },
+    "equipment_type_id": {
+      "type": "string",
+      "description": "Reference to EquipmentType template"
+    },
+    "equipment_type_name": {
+      "type": "string",
+      "description": "Equipment type from canonical Supabase taxonomy"
+    },
+    "equipment_family": {
+      "type": "string",
+      "description": "Equipment Family from canonical Supabase taxonomy"
+    },
+    "make": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "variant_trim": {
+      "type": "string"
+    },
+    "year": {
+      "type": "number"
+    },
+    "hours_mileage": {
+      "type": "string"
+    },
+    "condition": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Used",
+        "CPO",
+        "Demo",
+        "As-Is",
+        "Excellent",
+        "Good",
+        "Fair",
+        "Poor"
+      ]
+    },
+    "fuel_type": {
+      "type": "string",
+      "enum": [
+        "Diesel",
+        "Gas",
+        "Electric",
+        "Propane",
+        "N/A"
+      ]
+    },
+    "location_lot_bay": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "Trade-In",
+        "Auction",
+        "Wholesale Purchase",
+        "Consignment",
+        "Customer Direct",
+        "Dealer Trade",
+        "Repo",
+        "Other"
+      ]
+    },
+    "source_name": {
+      "type": "string"
+    },
+    "acquisition_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "key_count": {
+      "type": "string"
+    },
+    "current_status": {
+      "type": "string",
+      "enum": [
+        "Received",
+        "In Inspection",
+        "In Recon",
+        "Retail Ready",
+        "Listed-Active",
+        "Under Contract",
+        "Sold",
+        "Wholesale",
+        "Intake Needed",
+        "Inspection Needed",
+        "Recon Needed",
+        "Ready for Photos",
+        "Ready for Sale",
+        "Listed",
+        "Archived"
+      ],
+      "default": "Received"
+    },
+    "purchase_trade_value": {
+      "type": "number"
+    },
+    "est_recon_budget": {
+      "type": "number"
+    },
+    "actual_recon_cost": {
+      "type": "number"
+    },
+    "transport_cost": {
+      "type": "number"
+    },
+    "other_costs": {
+      "type": "number"
+    },
+    "floorplan_lender": {
+      "type": "string"
+    },
+    "target_list_price": {
+      "type": "number"
+    },
+    "min_acceptable_price": {
+      "type": "number"
+    },
+    "target_gross": {
+      "type": "string"
+    },
+    "finance_eligible": {
+      "type": "string",
+      "enum": [
+        "Yes",
+        "No",
+        "Conditional"
+      ]
+    },
+    "milestone_received": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_inspection_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_recon_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_cleaned_detailed": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_photos_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_listings_active": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_title_mso_verified": {
+      "type": "boolean",
+      "default": false
+    },
+    "milestone_retail_ready": {
+      "type": "boolean",
+      "default": false
+    },
+    "photo_folder": {
+      "type": "string"
+    },
+    "service_file": {
+      "type": "string"
+    },
+    "title_mso_location": {
+      "type": "string"
+    },
+    "inspection_report": {
+      "type": "string"
+    },
+    "title_status": {
+      "type": "string",
+      "enum": [
+        "Clean",
+        "Salvage",
+        "Branded",
+        "Pending",
+        "Bonded"
+      ]
+    },
+    "title_state": {
+      "type": "string"
+    },
+    "warranty_status": {
+      "type": "string",
+      "enum": [
+        "Factory Active",
+        "Extended Active",
+        "Expired",
+        "Transferable",
+        "None-As-Is"
+      ]
+    },
+    "warranty_exp_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "serial_data": {
+      "type": "object"
+    },
+    "spec_data": {
+      "type": "object"
+    },
+    "config_data": {
+      "type": "object"
+    },
+    "inspection_checks": {
+      "type": "object"
+    },
+    "inspection_notes": {
+      "type": "string"
+    },
+    "general_notes": {
+      "type": "string"
+    },
+    "prepared_by": {
+      "type": "string"
+    },
+    "prepared_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "qr_code_id": {
+      "type": "string",
+      "description": "Unique QR identifier e.g. TR-24-0147"
+    },
+    "qr_generated_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "qr_sticker_printed": {
+      "type": "boolean",
+      "default": false
+    },
+    "qr_sticker_printed_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "qr_sticker_printed_by": {
+      "type": "string"
+    }
+  }
+}

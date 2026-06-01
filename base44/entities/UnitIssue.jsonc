@@ -1,0 +1,118 @@
+{
+  "name": "UnitIssue",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "stock_number": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "Inspection",
+        "Technician",
+        "Customer Report",
+        "Lot Walk",
+        "Other"
+      ],
+      "default": "Inspection"
+    },
+    "component_system": {
+      "type": "string",
+      "enum": [
+        "Engine / Drivetrain",
+        "Hydraulics",
+        "Electrical",
+        "Structural / Body",
+        "Tires / Undercarriage",
+        "Fluid / Cooling",
+        "Safety Systems",
+        "Cab / Interior",
+        "Attachments",
+        "Cosmetic",
+        "Other"
+      ]
+    },
+    "issue_type": {
+      "type": "string",
+      "enum": [
+        "Wear",
+        "Damage",
+        "Failure",
+        "Missing",
+        "Leak",
+        "Noise",
+        "Code / Fault",
+        "Cosmetic",
+        "Other"
+      ],
+      "default": "Other"
+    },
+    "description": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "Critical",
+        "Major",
+        "Minor",
+        "Cosmetic"
+      ],
+      "default": "Minor"
+    },
+    "repair_class": {
+      "type": "string",
+      "enum": [
+        "Must Fix",
+        "Should Fix",
+        "Optional",
+        "Monitor",
+        "Disclose Only"
+      ],
+      "default": "Should Fix"
+    },
+    "safety_impact": {
+      "type": "boolean",
+      "default": false
+    },
+    "operational_impact": {
+      "type": "boolean",
+      "default": false
+    },
+    "sales_impact": {
+      "type": "boolean",
+      "default": false
+    },
+    "disclosure_required": {
+      "type": "boolean",
+      "default": false
+    },
+    "recommended_action": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Open",
+        "In Progress",
+        "Resolved",
+        "Deferred",
+        "Disclosed"
+      ],
+      "default": "Open"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "created_by": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "description"
+  ]
+}

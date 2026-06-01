@@ -1,0 +1,51 @@
+{
+  "name": "LaborEntry",
+  "type": "object",
+  "properties": {
+    "recon_plan_id": {
+      "type": "string"
+    },
+    "recon_job_id": {
+      "type": "string"
+    },
+    "unit_card_id": {
+      "type": "string"
+    },
+    "technician": {
+      "type": "string"
+    },
+    "work_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "hours": {
+      "type": "number"
+    },
+    "labor_type": {
+      "type": "string",
+      "enum": [
+        "Regular",
+        "Overtime",
+        "Warranty",
+        "Internal",
+        "Sublet"
+      ],
+      "default": "Regular"
+    },
+    "internal_rate": {
+      "type": "number"
+    },
+    "extended_cost": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "technician",
+    "hours",
+    "work_date"
+  ]
+}

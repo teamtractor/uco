@@ -1,0 +1,64 @@
+{
+  "name": "ReconIssue",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "Critical",
+        "Major",
+        "Minor",
+        "Cosmetic"
+      ],
+      "default": "Minor"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Engine / Drivetrain",
+        "Hydraulics",
+        "Electrical",
+        "Structural / Body",
+        "Safety",
+        "Tires / Undercarriage",
+        "Fluid Leak",
+        "Cosmetic",
+        "Other"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Open",
+        "In Progress",
+        "Resolved",
+        "Deferred"
+      ],
+      "default": "Open"
+    },
+    "reported_by": {
+      "type": "string"
+    },
+    "resolved_by": {
+      "type": "string"
+    },
+    "resolved_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "title"
+  ]
+}

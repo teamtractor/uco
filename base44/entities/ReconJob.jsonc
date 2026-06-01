@@ -1,0 +1,73 @@
+{
+  "name": "ReconJob",
+  "type": "object",
+  "properties": {
+    "recon_plan_id": {
+      "type": "string"
+    },
+    "unit_card_id": {
+      "type": "string",
+      "description": "Reference to UnitCard"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Engine / Drivetrain",
+        "Hydraulics",
+        "Electrical",
+        "Structural / Body",
+        "Safety",
+        "Tires / Undercarriage",
+        "Fluid / Filters",
+        "Cleaning / Detail",
+        "Inspection",
+        "Other"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Open",
+        "In Progress",
+        "Blocked",
+        "Complete",
+        "Cancelled"
+      ],
+      "default": "Open"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "default": "Medium"
+    },
+    "assigned_to": {
+      "type": "string"
+    },
+    "est_hours": {
+      "type": "number"
+    },
+    "actual_hours": {
+      "type": "number"
+    },
+    "blocker_notes": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "unit_card_id",
+    "title"
+  ]
+}

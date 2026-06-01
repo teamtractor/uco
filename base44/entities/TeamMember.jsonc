@@ -1,0 +1,54 @@
+{
+  "name": "TeamMember",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string",
+      "enum": [
+        "Management",
+        "Sales",
+        "Inventory",
+        "Operations",
+        "Shop",
+        "Admin"
+      ]
+    },
+    "access_level": {
+      "type": "string",
+      "enum": [
+        "Admin",
+        "Manager",
+        "Staff",
+        "Read-Only"
+      ],
+      "default": "Staff"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Inactive"
+      ],
+      "default": "Active"
+    },
+    "permissions": {
+      "type": "object",
+      "description": "Key-value permission flags"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

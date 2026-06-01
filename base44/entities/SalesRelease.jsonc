@@ -1,0 +1,56 @@
+{
+  "name": "SalesRelease",
+  "type": "object",
+  "properties": {
+    "unit_card_id": {
+      "type": "string"
+    },
+    "recon_plan_id": {
+      "type": "string"
+    },
+    "release_classification": {
+      "type": "string",
+      "enum": [
+        "Retail Ready",
+        "As-Is Disclosure",
+        "Conditional \u2014 Notes Required",
+        "Wholesale Only"
+      ],
+      "default": "Retail Ready"
+    },
+    "completed_repairs_summary": {
+      "type": "string"
+    },
+    "unresolved_issues": {
+      "type": "string"
+    },
+    "disclosure_items": {
+      "type": "string"
+    },
+    "sales_notes": {
+      "type": "string"
+    },
+    "required_documents_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "listing_ready": {
+      "type": "boolean",
+      "default": false
+    },
+    "photos_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "released_by": {
+      "type": "string"
+    },
+    "released_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "unit_card_id"
+  ]
+}
